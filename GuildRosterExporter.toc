@@ -1,0 +1,8 @@
+## Interface: 120000, 120001
+## Title: Guild Roster Exporter
+## Notes: Exports guild roster, raid attendance, activity, and chat snapshots
+## Author: Alan Carr
+## Version: 2.0
+## SavedVariables: GuildRosterDB
+
+GuildRosterExporter.lua
